@@ -42,7 +42,9 @@ export type ApiColor =
 
 /** URLからIDを取得 */
 const getId = (url: string | undefined) => {
-  if (!url) return ''
+  if (!url) {
+    return ''
+  }
   const match = url.match(/[a-f0-9]{32}/)
   return match ? match[0] : ''
 }
